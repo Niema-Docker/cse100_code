@@ -8,6 +8,5 @@ RUN sudo apt-get update && \
     echo '{"chat.disableAIFeatures": true, "chat.commandCenter.enabled": false, "workbench.settings.showAISearchToggle": false, "security.workspace.trust.enabled": false}' > /home/coder/.local/share/code-server/User/settings.json && \
 
     # clean things up
-    sudo apt-get autoremove -y && \
     sudo apt-get autoremove --purge -y && \
     sudo rm -rf /var/lib/apt/lists/*
